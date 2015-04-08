@@ -8,7 +8,7 @@ With additional changes/options:
 
 All flags are now simple true/false switches. And there is a DefaultRule.json file inside the jar, it will be copied to the config directory where it should be when it is a clean install (previous config is not found and rules directory is not found).
 
-Previous config will still be loaded by the mod. It is encouraged to use the new json rule system.
+Previous config file will still be loaded by the mod, but the mod will not create the config file. It is encouraged to use the new json rule system.
 
 >Animal // With this, it will ignore non-animal entities.
 
