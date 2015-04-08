@@ -2,11 +2,13 @@ About Configuration:
 
 After 1.7.x-v6 and 1.8.x-v2:
 
-Its basically same as before, but you can now use multiple json formatted files to build rules that will satisfy your needs.
+It's basically same as before, but you can now use multiple json formatted files to build rules that will satisfy your needs.
 
 With additional changes/options:
 
 All flags are now simple true/false switches. And there is a DefaultRule.json file inside the jar, it will be copied to the config directory where it should be when it is a clean install (previous config is not found and rules directory is not found).
+
+previous config will still be loaded by the mod.
 
 >Animal // With this, it will ignore non-animal entities.
 
