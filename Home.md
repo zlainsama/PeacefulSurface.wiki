@@ -19,6 +19,7 @@ All flags are now simple true/false switches. And there is a DefaultRule.json fi
 >InvertedLightLevelChecking // With this, it will do the inverted logic with the LightLevel Checking.
 
 Before 1.7.x-v6 and 1.8.x-v2:
+
 filteringRules - There are flags to control how things are checked by the mod, it's value is a combination of the following values. (default: MOB + CHECKING_LIGHTLEVEL = 2 + 4 = 6)
 
 >DISABLED            = 0   // This means it will do nothing.
