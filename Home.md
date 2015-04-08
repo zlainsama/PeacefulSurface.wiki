@@ -1,5 +1,24 @@
 About Configuration:
 
+After 1.7.x-v6 and 1.8.x-v2:
+
+Its basically same as before, but you can now use multiple json formatted files to build rules that will satisfy your needs.
+
+With additional changes/options:
+
+All flags are now simple true/false switches. And there is a DefaultRule.json file inside the jar, it will be copied to the config directory where it should be when it is a clean install (previous config is not found and rules directory is not found).
+
+>Animal // With this, it will ignore non-animal entities.
+
+>Tameable // With this, it will ignore non-tameable entities.
+
+>InvertedMobFilter // With this, it will do the inverted logic with the mobFilter.
+
+>InvertedDimensionFilter // With this, it will do the inverted logic with the dimensionFilter.
+
+>InvertedLightLevelChecking // With this, it will do the inverted logic with the LightLevel Checking.
+
+Before 1.7.x-v6 and 1.8.x-v2:
 filteringRules - There are flags to control how things are checked by the mod, it's value is a combination of the following values. (default: MOB + CHECKING_LIGHTLEVEL = 2 + 4 = 6)
 
 >DISABLED            = 0   // This means it will do nothing.
