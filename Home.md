@@ -1,6 +1,6 @@
-About Configuration:
+# About Configuration:
 
-After 1.7.x-v6 and 1.8.x-v2:
+## After 1.7.x-v6 and 1.8.x-v2:
 
 It's basically same as before, but you can now use multiple json formatted files to build rules that will satisfy your needs.
 
@@ -20,7 +20,7 @@ Previous config file will still be loaded by the mod, but the mod will not creat
 
 >InvertedLightLevelChecking // With this, it will do the inverted logic with the LightLevel Checking.
 
-Before 1.7.x-v6 and 1.8.x-v2:
+## Before 1.7.x-v6 and 1.8.x-v2:
 
 filteringRules - There are flags to control how things are checked by the mod, it's value is a combination of the following values. (default: MOB + CHECKING_LIGHTLEVEL = 2 + 4 = 6)
 
