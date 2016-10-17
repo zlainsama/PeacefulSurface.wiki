@@ -4,7 +4,7 @@
 
 Additional filtering options:
 
->MoonPhase // If this is 0, it will be ignored; If this is between 1 and 8, this rule will only be effective in the corresponding moon phase.
+>MoonPhase // If this is 0, it will be ignored; If this is between 1 and 8, this rule will only be effective in the corresponding moon phase. (Default: 0) (If it's missing or an invalid value is assigned, it will be treated as 0)
 
 Corresponding moon phases (these names are from [Minecraft wiki](http://minecraft.gamepedia.com/Moon#Phases)):
 >1 = Full Moon
