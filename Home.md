@@ -1,5 +1,28 @@
 # About Configuration:
 
+## After 1.10.2-v2:
+
+Additional filtering options:
+
+>MoonPhase // If this is 0, it will be ignored; If this is between 1 and 8, this rule will only be effective in the corresponding moon phase.
+
+Corresponding moon phases (these names are from [Minecraft wiki](http://minecraft.gamepedia.com/Moon#Phases)):
+>1 = Full Moon
+
+>2 = Waning Gibbous
+
+>3 = Last Quarter
+
+>4 = Waning Crescent
+
+>5 = New Moon
+
+>6 = Waxing Crescent
+
+>7 = First Quarter
+
+>8 = Waxing Gibbous
+
 ## After 1.7.x-v6 and 1.8.x-v2:
 
 It's basically same as before, but you can now use multiple json formatted files to build rules that will satisfy your needs.
