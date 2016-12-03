@@ -1,5 +1,11 @@
 # About Configuration:
 
+## After 1.10.2-v3 and 1.11-v2:
+
+Additional filtering options:
+
+>DisabledUnderBloodmoon // If this is true, this rule will be disabled when Bloodmoon is active. (Default: false) (This will be auto-disabled if Bloodmoon isn't installed)
+
 ## After 1.10.2-v2:
 
 Additional filtering options:
