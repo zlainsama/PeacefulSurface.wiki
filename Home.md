@@ -4,7 +4,7 @@
 
 Additional filtering options:
 
->DisabledUnderBloodmoon // If this is true, this rule will be disabled when Bloodmoon is active. (Default: false) (The feature will be auto-disabled if Bloodmoon isn't installed and this will has no effect)
+>DisabledUnderBloodmoon // If this is true, this rule will be disabled when Bloodmoon is active. (Default: false) (The feature will be auto-disabled if Bloodmoon isn't installed and this will have no effect)
 
 ## After 1.10.2-v2:
 
