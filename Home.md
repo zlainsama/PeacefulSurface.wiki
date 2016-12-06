@@ -71,6 +71,6 @@ filteringRules - There are flags to control how things are checked by the mod, i
 
 LIGHTLEVEL - This value is used for further checking described above. (default: 0)
 
-mobFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain mobs. The mod will try to match the name of the entity. If matched, it will ignore the entity. (default: "(\bSlime\b)") (the default will filter out normal slimes)
+mobFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain mobs. The mod will try to match the name of the entity. If matched, it will ignore the entity. (default: "(\\bSlime\\b)") (the default will filter out normal slimes)
 
-dimensionFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain dimensions. The mod will try to match the name of the dimension. If matched, it will ignore the dimension. The mod will also try to match the dimension id, it will create a string with dimension id added at the end, example: "DIM0" (DIM0, means overworld, it can be minus). If matched, it will ignore the dimension. (default: "(\bThe End\b)|(\bNether\b)") (the default will filter out nether and the end)
+dimensionFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain dimensions. The mod will try to match the name of the dimension. If matched, it will ignore the dimension. The mod will also try to match the dimension id, it will create a string with dimension id added at the end, example: "DIM0" (DIM0, means overworld, it can be minus). If matched, it will ignore the dimension. (default: "(\\bThe End\\b)|(\\bNether\\b)") (the default will filter out nether and the end)
