@@ -22,6 +22,8 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >MoonPhase  
 >DisabledUnderBloodmoon  
 
+A rule need at least one check to make a difference.
+
 ## After 1.10.2-v3 and 1.11-v2:
 
 Additional filtering options:
