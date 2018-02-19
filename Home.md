@@ -35,21 +35,14 @@ Additional filtering options:
 >MoonPhase // If this is 0, it will be ignored; If this is between 1 and 8, this rule will only be effective in the corresponding moon phase. (Default: 0) (If it's missing or an invalid value is assigned, it will be treated as 0)
 
 Corresponding moon phases (these names are from [Minecraft wiki](http://minecraft.gamepedia.com/Moon#Phases)):
->1 = Full Moon
-
->2 = Waning Gibbous
-
->3 = Last Quarter
-
->4 = Waning Crescent
-
->5 = New Moon
-
->6 = Waxing Crescent
-
->7 = First Quarter
-
->8 = Waxing Gibbous
+>1 = Full Moon  
+>2 = Waning Gibbous  
+>3 = Last Quarter  
+>4 = Waning Crescent  
+>5 = New Moon  
+>6 = Waxing Crescent  
+>7 = First Quarter  
+>8 = Waxing Gibbous  
 
 ## After 1.7.x-v6 and 1.8.x-v2:
 
@@ -61,15 +54,11 @@ All flags are now simple true/false switches. And there is a DefaultRule.json fi
 
 Previous config file will still be loaded by the mod, but the mod will not create the config file. It is encouraged to use the new json rule system.
 
->Animal // With this, it will ignore non-animal entities.
-
->Tameable // With this, it will ignore non-tameable entities.
-
->InvertedMobFilter // With this, it will do the inverted logic with the mobFilter.
-
->InvertedDimensionFilter // With this, it will do the inverted logic with the dimensionFilter.
-
->InvertedLightLevelChecking // With this, it will do the inverted logic with the LightLevel Checking.
+>Animal // With this, it will ignore non-animal entities.  
+>Tameable // With this, it will ignore non-tameable entities.  
+>InvertedMobFilter // With this, it will do the inverted logic with the mobFilter.  
+>InvertedDimensionFilter // With this, it will do the inverted logic with the dimensionFilter.  
+>InvertedLightLevelChecking // With this, it will do the inverted logic with the LightLevel Checking.  
 
 ## Before 1.7.x-v6 and 1.8.x-v2:
 
@@ -91,8 +80,8 @@ filteringRules - There are flags to control how things are checked by the mod, i
 
 >NIGHT               = 64  // With this, it will check if it is night time (per-dimension). If not night time, the entity will not be able to spawn. (this is the opposite of DAY)
 
-LIGHTLEVEL - This value is used for further checking described above. (default: 0)
+>LIGHTLEVEL - This value is used for further checking described above. (default: 0)
 
-mobFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain mobs. The mod will try to match the name of the entity. If matched, it will ignore the entity. (default: "(\\\\bSlime\\\\b)") (the default will filter out normal slimes)
+>mobFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain mobs. The mod will try to match the name of the entity. If matched, it will ignore the entity. (default: "(\\\\bSlime\\\\b)") (the default will filter out normal slimes)
 
-dimensionFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain dimensions. The mod will try to match the name of the dimension. If matched, it will ignore the dimension. The mod will also try to match the dimension id, it will create a string with dimension id added at the end, example: "DIM0" (DIM0, means overworld, it can be minus). If matched, it will ignore the dimension. (default: "(\\\\bThe End\\\\b)|(\\\\bNether\\\\b)") (the default will filter out nether and the end)
+>dimensionFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain dimensions. The mod will try to match the name of the dimension. If matched, it will ignore the dimension. The mod will also try to match the dimension id, it will create a string with dimension id added at the end, example: "DIM0" (DIM0, means overworld, it can be minus). If matched, it will ignore the dimension. (default: "(\\\\bThe End\\\\b)|(\\\\bNether\\\\b)") (the default will filter out nether and the end)
