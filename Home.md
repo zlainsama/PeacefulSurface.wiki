@@ -2,7 +2,7 @@
 
 ## Notes
 
-These are actual checks: they decide if a mob should be denied from spawning.
+These are checks: they decide if a mob should be denied from spawning.
 
 >Checking_LightLevel & LightLevel & InvertedLightLevelChecking  
 >Raining  
