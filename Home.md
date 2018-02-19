@@ -1,5 +1,27 @@
 # About Configuration:
 
+## Notes
+
+These are actual checks: they decide if a mob should be denied from spawning.
+
+>Checking_LightLevel & LightLevel & InvertedLightLevelChecking  
+>Raining  
+>Thundering  
+>Day  
+>Night  
+
+These are filters: they prevent a mob from checks or disable the rule in a certain condition.
+
+>Disabled  
+>Living  
+>Mob  
+>Animal  
+>Tameable  
+>mobFilter & InvertedMobFilter  
+>dimensionFilter & InvertedDimensionFilter  
+>MoonPhase  
+>DisabledUnderBloodmoon  
+
 ## After 1.10.2-v3 and 1.11-v2:
 
 Additional filtering options:
