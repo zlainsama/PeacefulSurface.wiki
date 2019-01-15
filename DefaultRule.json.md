@@ -20,3 +20,26 @@
   "DisabledUnderBloodmoon": false
 }
 ```
+# Latest version:
+```json
+{
+  "Disabled": false,
+  "Living": false,
+  "Mob": true,
+  "Animal": false,
+  "Tameable": false,
+  "Checking_LightLevel": true,
+  "Raining": false,
+  "Thundering": false,
+  "Day": false,
+  "Night": false,
+  "InvertedMobFilter": false,
+  "InvertedDimensionFilter": false,
+  "InvertedLightLevelChecking": false,
+  "mobFilter": "(\\bminecraft:slime\\b)|(\\bminecraft:phantom\\b)|(\\bminecraft:pillager\\b)|(\\bminecraft:illager_beast\\b)",
+  "dimensionFilter": "(\\bminecraft:the_end\\b)|(\\bminecraft:the_nether\\b)",
+  "LightLevel": 0,
+  "MoonPhase": 0,
+  "DisabledUnderBloodmoon": false
+}
+```
