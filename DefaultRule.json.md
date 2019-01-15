@@ -20,7 +20,7 @@
   "DisabledUnderBloodmoon": false
 }
 ```
-# Latest version:
+# Latest version (in v1-fabric):
 ```json
 {
   "Disabled": false,
