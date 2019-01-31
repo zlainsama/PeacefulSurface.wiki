@@ -20,14 +20,13 @@
   "DisabledUnderBloodmoon": false
 }
 ```
-# Latest version (in v1-fabric):
+# Latest version (in v2-fabric):
 ```json
 {
   "Disabled": false,
   "Living": false,
-  "Mob": true,
+  "Monster": true,
   "Animal": false,
-  "Tameable": false,
   "Checking_LightLevel": true,
   "Raining": false,
   "Thundering": false,
@@ -36,7 +35,7 @@
   "InvertedMobFilter": false,
   "InvertedDimensionFilter": false,
   "InvertedLightLevelChecking": false,
-  "mobFilter": "(\\bminecraft:slime\\b)|(\\bminecraft:phantom\\b)|(\\bminecraft:pillager\\b)|(\\bminecraft:illager_beast\\b)",
+  "mobFilter": "(\\bminecraft:slime\\b)|(\\bminecraft:phantom\\b)|(\\bminecraft:pillager\\b)|(\\bminecraft:ravager\\b)",
   "dimensionFilter": "(\\bminecraft:the_end\\b)|(\\bminecraft:the_nether\\b)",
   "LightLevel": 0,
   "MoonPhase": 0,
