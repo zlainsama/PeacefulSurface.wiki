@@ -24,6 +24,9 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 
 A rule need at least one check to make a difference.
 
+And these are going to be removed in later versions, unless it become easier for the mod to check.
+>Tameable
+
 ## After 1.10.2-v3 and 1.11-v2:
 
 Additional filtering options:
