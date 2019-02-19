@@ -2,6 +2,28 @@
 {
   "Disabled": false,
   "Living": false,
+  "Monster": true,
+  "Animal": false,
+  "Checking_LightLevel": true,
+  "Raining": false,
+  "Thundering": false,
+  "Day": false,
+  "Night": false,
+  "InvertedMobFilter": false,
+  "InvertedDimensionFilter": false,
+  "InvertedLightLevelChecking": false,
+  "mobFilter": "(\\bminecraft:slime\\b)|(\\bminecraft:phantom\\b)",
+  "dimensionFilter": "(\\bminecraft:the_end\\b)|(\\bminecraft:the_nether\\b)",
+  "LightLevel": 0,
+  "MoonPhase": 0,
+  "DisabledUnderBloodmoon": false
+}
+```
+# In previous versions:
+```json
+{
+  "Disabled": false,
+  "Living": false,
   "Mob": true,
   "Animal": false,
   "Tameable": false,
@@ -20,7 +42,7 @@
   "DisabledUnderBloodmoon": false
 }
 ```
-# Latest version (in v2-fabric):
+# In fabric versions:
 ```json
 {
   "Disabled": false,
