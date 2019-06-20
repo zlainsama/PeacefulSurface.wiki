@@ -27,6 +27,20 @@ A rule need at least one check to make a difference.
 And these are going to be removed in later versions, unless it become easier for the mod to check.
 >Tameable
 
+## After 1.12.2-v2, 1.13.2-v2 and 1.14.2-v1:
+
+Additional checks:
+
+>Sunny // With this, it will check if the world is sunny(not raining/thundering) (per-dimension). If not sunny, the entity will not be able to spawn.
+
+Additional filtering options:
+
+>DisabledWhenSunny // If this is true, this rule will not work when the world is sunny(not raining/thundering) (per-dimension). (Default: false)
+>DisabledWhenRaining // If this is true, this rule will not work when the world is raining (per-dimension). (Default: false)
+>DisabledWhenThundering // If this is true, this rule will not work when the world is thundering (per-dimension). (Default: false)
+>DisabledWhenDay // If this is true, this rule will not work when the world is in day time (per-dimension). (Default: false)
+>DisabledWhenNight // If this is true, this rule will not work when the world is not in day time (per-dimension). (Default: false)
+
 ## After 1.10.2-v3 and 1.11-v2:
 
 Additional filtering options:
