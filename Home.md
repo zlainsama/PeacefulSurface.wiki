@@ -5,6 +5,7 @@
 These are checks: they decide if a mob should be denied from spawning.
 
 >Checking_LightLevel & LightLevel & InvertedLightLevelChecking  
+>Sunny  
 >Raining  
 >Thundering  
 >Day  
@@ -21,6 +22,11 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >dimensionFilter & InvertedDimensionFilter  
 >MoonPhase  
 >DisabledUnderBloodmoon  
+>DisabledWhenSunny  
+>DisabledWhenRaining  
+>DisabledWhenThundering  
+>DisabledWhenDay  
+>DisabledWhenNight  
 
 A rule need at least one check to make a difference.
 
@@ -36,9 +42,13 @@ Additional checks:
 Additional filtering options:
 
 >DisabledWhenSunny // If this is true, this rule will not work when the world is sunny(not raining/thundering) (per-dimension). (Default: false)
+
 >DisabledWhenRaining // If this is true, this rule will not work when the world is raining (per-dimension). (Default: false)
+
 >DisabledWhenThundering // If this is true, this rule will not work when the world is thundering (per-dimension). (Default: false)
+
 >DisabledWhenDay // If this is true, this rule will not work when the world is in day time (per-dimension). (Default: false)
+
 >DisabledWhenNight // If this is true, this rule will not work when the world is not in day time (per-dimension). (Default: false)
 
 ## After 1.10.2-v3 and 1.11-v2:
