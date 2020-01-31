@@ -5,6 +5,7 @@
 These are checks: they decide if a mob should be denied from spawning.
 
 >Checking_LightLevel & LightLevel & InvertedLightLevelChecking  
+>Checking_Altitude & Altitude & InvertedAltitudeChecking
 >Sunny  
 >Raining  
 >Thundering  
@@ -30,8 +31,13 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 
 A rule need at least one check to make a difference.
 
-And these are going to be removed in later versions, unless it become easier for the mod to check.
->Tameable
+## After 1.15.2-v2:
+
+Additional checks:
+
+>Checking_Altitude // With this, it will check the Altitude value. If the spawning mob's y position is larger than the value of Altitude, it will be denied.
+
+>InvertedAltitudeChecking // With this, it will do the inverted logic with the Altitude Checking.
 
 ## After 1.12.2-v2, 1.13.2-v2 and 1.14.2-v1:
 
