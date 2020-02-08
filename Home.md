@@ -5,7 +5,7 @@
 These are checks: they decide if a mob should be denied from spawning.
 
 >Checking_LightLevel & LightLevel & InvertedLightLevelChecking  
->Checking_Altitude & Altitude & InvertedAltitudeChecking
+>Checking_Altitude & Altitude & InvertedAltitudeChecking  
 >Sunny  
 >Raining  
 >Thundering  
