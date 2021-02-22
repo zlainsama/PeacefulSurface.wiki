@@ -19,8 +19,9 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >Mob  
 >Animal  
 >Tameable  
->mobFilter & InvertedMobFilter  
->dimensionFilter & InvertedDimensionFilter  
+>UseMobFilter & mobFilter & InvertedMobFilter  
+>UseDimensionFilter & dimensionFilter & InvertedDimensionFilter  
+>UseBiomeFilter & biomeFilter & InvertedBiomeFilter  
 >MoonPhase  
 >DisabledUnderBloodmoon  
 >DisabledWhenSunny  
@@ -30,6 +31,20 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >DisabledWhenNight  
 
 A rule need at least one check to make a difference.
+
+## After 1.16.5-v2:
+
+Additional filters:
+
+>UseMobFilter // Without this, it will NOT use the mobFilter.
+
+>UseDimensionFilter // Without this, it will NOT use the dimensionFilter.
+
+>UseBiomeFilter // Without this, it will NOT use the biomeFilter.
+
+>InvertedBiomeFilter // With this, it will do the inverted logic with the Biome Filtering.
+
+>biomeFilter // This value is a regex string that will be compiled by the mod and then used to filter out certain mobs. The mod will try to match the biome name of entity spawning. If matched, it will ignore the entity.
 
 ## After 1.15.2-v2:
 
@@ -47,27 +62,27 @@ Additional checks:
 
 Additional filtering options:
 
->DisabledWhenSunny // If this is true, this rule will not work when the world is sunny(not raining/thundering) (per-dimension). (Default: false)
+>DisabledWhenSunny // If this is true, this rule will not work when the world is sunny(not raining/thundering) (per-dimension).
 
->DisabledWhenRaining // If this is true, this rule will not work when the world is raining (per-dimension). (Default: false)
+>DisabledWhenRaining // If this is true, this rule will not work when the world is raining (per-dimension).
 
->DisabledWhenThundering // If this is true, this rule will not work when the world is thundering (per-dimension). (Default: false)
+>DisabledWhenThundering // If this is true, this rule will not work when the world is thundering (per-dimension).
 
->DisabledWhenDay // If this is true, this rule will not work when the world is in day time (per-dimension). (Default: false)
+>DisabledWhenDay // If this is true, this rule will not work when the world is in day time (per-dimension).
 
->DisabledWhenNight // If this is true, this rule will not work when the world is not in day time (per-dimension). (Default: false)
+>DisabledWhenNight // If this is true, this rule will not work when the world is not in day time (per-dimension).
 
 ## After 1.10.2-v3 and 1.11-v2:
 
 Additional filtering options:
 
->DisabledUnderBloodmoon // If this is true, this rule will be disabled when Bloodmoon is active. (Default: false) (The feature will be auto-disabled if Bloodmoon isn't installed and this will have no effect)
+>DisabledUnderBloodmoon // If this is true, this rule will be disabled when Bloodmoon is active. (The feature will be auto-disabled if Bloodmoon isn't installed and this will have no effect)
 
 ## After 1.10.2-v2:
 
 Additional filtering options:
 
->MoonPhase // If this is 0, it will be ignored; If this is between 1 and 8, this rule will only be effective in the corresponding moon phase. (Default: 0) (If it's missing or an invalid value is assigned, it will be treated as 0)
+>MoonPhase // If this is 0, it will be ignored; If this is between 1 and 8, this rule will only be effective in the corresponding moon phase. (If it's missing or an invalid value is assigned, it will be treated as 0)
 
 Corresponding moon phases (these names are from [Minecraft wiki](http://minecraft.gamepedia.com/Moon#Phases)):
 >1 = Full Moon  
@@ -97,7 +112,7 @@ Previous config file will still be loaded by the mod, but the mod will not creat
 
 ## Before 1.7.x-v6 and 1.8.x-v2:
 
-filteringRules - There are flags to control how things are checked by the mod, it's value is a combination of the following values. (default: MOB + CHECKING_LIGHTLEVEL = 2 + 4 = 6)
+filteringRules - There are flags to control how things are checked by the mod, it's value is a combination of the following values.
 
 >DISABLED            = 0   // This means it will do nothing.
 
@@ -115,8 +130,8 @@ filteringRules - There are flags to control how things are checked by the mod, i
 
 >NIGHT               = 64  // With this, it will check if it is night time (per-dimension). If not night time, the entity will not be able to spawn. (this is the opposite of DAY)
 
->LIGHTLEVEL - This value is used for further checking described above. (default: 0)
+>LIGHTLEVEL - This value is used for further checking described above.
 
->mobFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain mobs. The mod will try to match the name of the entity. If matched, it will ignore the entity. (default: "(\\\\bSlime\\\\b)") (the default will filter out normal slimes)
+>mobFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain mobs. The mod will try to match the name of the entity. If matched, it will ignore the entity.
 
->dimensionFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain dimensions. The mod will try to match the name of the dimension. If matched, it will ignore the dimension. The mod will also try to match the dimension id, it will create a string with dimension id added at the end, example: "DIM0" (DIM0, means overworld, it can be minus). If matched, it will ignore the dimension. (default: "(\\\\bThe End\\\\b)|(\\\\bNether\\\\b)") (the default will filter out nether and the end)
+>dimensionFilter - This value is a regex string that will be compiled by the mod and then used to filter out certain dimensions. The mod will try to match the name of the dimension. If matched, it will ignore the dimension. The mod will also try to match the dimension id, it will create a string with dimension id added at the end, example: "DIM0" (DIM0, means overworld, it can be minus). If matched, it will ignore the dimension.
