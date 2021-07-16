@@ -6,6 +6,8 @@ These are checks: they decide if a mob should be denied from spawning.
 
 >Checking_LightLevel & LightLevel & InvertedLightLevelChecking  
 >Checking_Altitude & Altitude & InvertedAltitudeChecking  
+>Checking_BlockLight & BlockLight & InvertedBlockLightChecking  
+>Checking_SkyLight & SkyLight & InvertedSkyLightChecking  
 >Sunny  
 >Raining  
 >Thundering  
@@ -31,6 +33,18 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >DisabledWhenNight  
 
 A rule need at least one check to make a difference.
+
+## After 1.16.5-v4 and 1.17.1-v2-fabric:
+
+Additional checks:
+
+>Checking_BlockLight // With this, it will check the BlockLight value. If the BlockLight at the spawning position is larger than the value of BlockLight, the spawn will be denied.
+
+>Checking_SkyLight // With this, it will check the SkyLight value. If the SkyLight at the spawning position is larger than the value of SkyLight, the spawn will be denied.
+
+>InvertedBlockLightChecking // With this, it will do the inverted logic with the BlockLight Checking.
+
+>InvertedSkyLightChecking // With this, it will do the inverted logic with the SkyLight Checking.
 
 ## After 1.16.5-v2:
 
