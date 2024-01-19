@@ -25,6 +25,7 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >UseDimensionFilter & dimensionFilter & InvertedDimensionFilter  
 >UseBiomeFilter & biomeFilter & InvertedBiomeFilter  
 >MoonPhase  
+>Difficulty  
 >DisabledUnderBloodmoon  
 >DisabledWhenSunny  
 >DisabledWhenRaining  
@@ -33,6 +34,18 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >DisabledWhenNight  
 
 A rule need at least one check to make a difference.
+
+## After 1.20.1-v2, 1.20.2-v2, 1.20.4-v2, 1.20.1-v2-fabric, 1.20.2-v2-fabric, 1.20.4-v2-fabric, 1.20.2-v2-neoforge and 1.20.4-v2-neoforge:
+
+Additional filtering options:
+
+>Difficulty // If this is 0, it will be ignored; If this is between 1 and 4, this rule will only be effective in the corresponding difficulty. (If it's missing or an invalid value is assigned, it will be treated as 0)
+
+Corresponding difficulties:
+>1 = Peaceful  
+>2 = Easy  
+>3 = Normal  
+>4 = Hard  
 
 ## After 1.16.5-v4 and 1.17.1-v2-fabric:
 
