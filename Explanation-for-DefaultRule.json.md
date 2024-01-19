@@ -33,6 +33,7 @@
   "BlockLight": 0,  // this is an integer, this rule will prevent the spawning if the spawning location has a block light level above this value. if 'InvertedBlockLightChecking' is set to true, this rule will prevent the spawning if the spawning location has a block light level of this value or below.
   "SkyLight": 0,  // this is an integer, this rule will prevent the spawning if the spawning location has a sky light level above this value. if 'InvertedSkyLightChecking' is set to true, this rule will prevent the spawning if the spawning location has a sky light level of this value or below.
   "MoonPhase": 0,  // this is an integer, if set to above 0 and below 9, this rule will only work during corresponding moon phases.
+  "Difficulty": 0,  // this is an integer, if set to above 0 and below 5, this rule will only work if current dimension is in corresponding difficulties.
   "DisabledUnderBloodmoon": false,  // if set to true, this rule will be disabled when current dimension is considered undergoing a BloodMoon.
   "DisabledWhenSunny": false,  // if set to true, this rule will be disabled when current dimension is considered Sunny.
   "DisabledWhenRaining": false,  // if set to true, this rule will be disabled when current dimension is considered Raining.
