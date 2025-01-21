@@ -9,6 +9,7 @@
   "UseMobFilter": true,  // if this is set to true, this rule will use 'mobFilter' and 'InvertedMobFilter'.
   "UseDimensionFilter": true,  // if this is set to true, this rule will use 'dimensionFilter' and 'InvertedDimensionFilter'.
   "UseBiomeFilter": false,  // if this is set to true, this rule will use 'biomeFilter' and 'InvertedBiomeFilter'.
+  "UseLunarNameFilter": false,  // if this is set to true, this rule will use 'lunarNameFilter' and 'InvertedLunarNameFilter'.
   "Checking_LightLevel": true,  // if this is set to true, this rule will use 'LightLevel' and 'InvertedLightLevelChecking'.
   "Checking_Altitude": false,  // if this is set to true, this rule will use 'Altitude' and 'InvertedAltitudeChecking'.
   "Checking_BlockLight": false,  // if this is set to true, this rule will use 'BlockLight' and 'InvertedBlockLightChecking'.
@@ -21,6 +22,7 @@
   "InvertedMobFilter": false,  // see 'mobFilter' for more info.
   "InvertedDimensionFilter": false,  // see 'dimensionFilter' for more info.
   "InvertedBiomeFilter": true,  // see 'biomeFilter' for more info.
+  "InvertedLunarNameFilter": false,  // see 'lunarNameFilter' for more info.
   "InvertedLightLevelChecking": false,  // see 'LightLevel' for more info.
   "InvertedAltitudeChecking": false,  // see 'Altitude' for more info.
   "InvertedBlockLightChecking": false,  // see 'BlockLight' for more info.
@@ -28,6 +30,7 @@
   "mobFilter": "(\\bminecraft:slime\\b)",  // this is a regex, entities that match this will be ignored by this rule. if 'InvertedMobFilter' is set to true, entities that do not match this will be ignored by this rule.
   "dimensionFilter": "(\\bminecraft:the_end\\b)|(\\bminecraft:the_nether\\b)",  // this is a regex, dimensions that match this will be ignored by this rule. if 'InvertedDimensionFilter' is set to true, entities that do not match this will be ignored by this rule.
   "biomeFilter": "(\\bminecraft:plains\\b)",  // this is a regex, biomes that match this will be ignored by this rule. if 'InvertedBiomeFilter' is set to true, entities that do not match this will be ignored by this rule.
+  "lunarNameFilter": "(\\benhancedcelestials:blood_moon\\b)",  // this is a regex, lunar events that match this will be ignored by this rule. if 'InvertedLunarNameFilter' is set to true, entities that do not match this will be ignored by this rule.
   "LightLevel": 0,  // this is an integer, this rule will prevent the spawning if the spawning location has a light level above this value. if 'InvertedLightLevelChecking' is set to true, this rule will prevent the spawning if the spawning location has a light level of this value or below.
   "Altitude": 60,  // this is an integer, this rule will prevent the spawning if the spawning location has an altitude above this value. if 'InvertedAltitudeChecking' is set to true, this rule will prevent the spawning if the spawning location has an altitude of this value or below.
   "BlockLight": 0,  // this is an integer, this rule will prevent the spawning if the spawning location has a block light level above this value. if 'InvertedBlockLightChecking' is set to true, this rule will prevent the spawning if the spawning location has a block light level of this value or below.
