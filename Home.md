@@ -24,6 +24,7 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >UseMobFilter & mobFilter & InvertedMobFilter  
 >UseDimensionFilter & dimensionFilter & InvertedDimensionFilter  
 >UseBiomeFilter & biomeFilter & InvertedBiomeFilter  
+>UseLunarNameFilter & lunarNameFilter & InvertedLunarNameFilter  
 >MoonPhase  
 >Difficulty  
 >DisabledUnderBloodmoon  
@@ -34,6 +35,16 @@ These are filters: they prevent a mob from checks or disable the rule in a certa
 >DisabledWhenNight  
 
 A rule need at least one check to make a difference.
+
+## After 1.20.1-v2b, 1.21.4-v1c, 1.20.1-v2e-fabric, 1.21.4-v1b-fabric and 1.21.4-v1c-neoforge:
+
+Additional filters:
+
+>UseLunarNameFilter // Without this, it will NOT use the lunarNameFilter.
+
+>InvertedLunarNameFilter // With this, it will do the inverted logic with the LunarName Filtering.
+
+>lunarNameFilter // This value is a regex string that will be compiled by the mod and then used to filter out certain lunar events. The mod will try to match the name of the current lunar event during entity spawning. If matched, it will ignore the entity.
 
 ## After 1.20.1-v2, 1.20.2-v2, 1.20.4-v2, 1.20.1-v2-fabric, 1.20.2-v2-fabric, 1.20.4-v2-fabric, 1.20.2-v2-neoforge and 1.20.4-v2-neoforge:
 
@@ -71,7 +82,7 @@ Additional filters:
 
 >InvertedBiomeFilter // With this, it will do the inverted logic with the Biome Filtering.
 
->biomeFilter // This value is a regex string that will be compiled by the mod and then used to filter out certain mobs. The mod will try to match the biome name of entity spawning. If matched, it will ignore the entity.
+>biomeFilter // This value is a regex string that will be compiled by the mod and then used to filter out certain biomes. The mod will try to match the biome name of entity spawning. If matched, it will ignore the entity.
 
 ## After 1.15.2-v2:
 
